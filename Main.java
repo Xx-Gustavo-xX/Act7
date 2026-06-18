@@ -1,68 +1,87 @@
-package Actividad5Lafuente;
-
+package Actividad7_Rodriguez;
 
 
 public class Main {
 
 	public static void main(String[] args) {
 		
-		Libro libro1 = new Libro ();
+		Manga manga1 = new Manga ();
 		
-		libro1.setTitulo("Los 3 marranos");
-		libro1.setAutor("Chespirk");
-		libro1.setISBN(348);
-		libro1.setEjemplares(4);
-		libro1.setPrestamo(false);
-		libro1.setDevolucion(false);
+		manga1.setTitulo("Dragon bolseta");
+		manga1.setAutor("Akira yama");
+		manga1.setIlustrador("Tao Pai Pai");
+		manga1.setEjemplares(2);
+		manga1.setTomo(4);
 		
-		Libro libro2 = new Libro(libro1);
-		libro2.setISBN(7899); 
-		libro2.setEjemplares(2);
+		Manga manga2 = new Manga ();
 		
-		Libro libro3 = new Libro ("La caperucita rosa", "Maria elena wolf", 786, 2, false, false);
+		manga2.setTitulo("Pokemom");
+		manga2.setAutor("jijeo");
+		manga2.setIlustrador("Marrano");
+		manga2.setEjemplares(4);
+		manga2.setTomo(7);
 		
-		Libro libro4 = new Libro ("Picocho", "Coffler", 4532-12, 5, false, false);
+		AudioLibro AudLib1 = new AudioLibro();
 
-		Libro libro5 = new Libro ("El pirata de los anillos", "Goku", 64523-2, 10, false, false);
+		AudLib1.setTitulo("Alibaba y los 40 jijones ");
+		AudLib1.setAutor("Mani");
+		AudLib1.setEjemplares(8);
+		AudLib1.setDuracion(60);
+		AudLib1.setNarrador("Dallas");
+
+		AudioLibro AudLib2 = new AudioLibro();
+
+		AudLib2.setTitulo("Why shoot a butler?");
+		AudLib2.setAutor("Huaquipa");
+		AudLib2.setEjemplares(3);
+		AudLib2.setDuracion(60);
+		AudLib2.setNarrador("Mario Castañeda");
 		
-		Libro libro6 = new Libro ("Scott pilgom", "Tsubasa", 878-2, 8, false, false);
 		
-		Libro libro7 = new Libro ("Sprayderman", "Wallace ", 889-4, 0, false, false);
+		System.err.println("-----MANGA 1------\n");
+		manga1.prestamo();
+		manga1.MostrarDatos();
+		manga1.Devolucion();
+		manga1.prestamo();
+		manga1.prestamo();
+		manga1.MostrarDatos();
+		
+		System.err.println("-----MANGA 2------\n");
+		manga2.prestamo();
+		manga2.MostrarDatos();
+		manga2.Devolucion();
+		manga2.prestamo();
+		manga2.prestamo();
+		manga2.MostrarDatos();
 		
 		
+		System.err.println("-----Audio Libro 1------\n");
+		AudLib1.prestamo();
+		AudLib1.prestamo();
+		AudLib1.MostrarDatos();
+		AudLib1.Devolucion();
+		AudLib1.prestamo();
+		AudLib1.prestamo();
+
+		AudLib1.MostrarDatos();
 		
-		System.err.println("-----PERSONA 1------\n");
-		libro1.prestamo();
-		libro1.mostrarDatos();
-		libro1.devolucion();
-		libro1.mostrarDatos();
+		System.err.println("-----Audio Libro 2------\n");
+		AudLib2.prestamo();
+		AudLib2.MostrarDatos();
+		AudLib2.Devolucion();
+		AudLib2.prestamo();
+		AudLib2.prestamo();
+		AudLib2.MostrarDatos();
 		
 		
+
 		
-		System.err.println("\n-----PERSONA 2------\n");
-		libro2.prestamo();
-		libro2.mostrarDatos();
-		libro2.devolucion();
-		libro2.mostrarDatos();
 		
-		System.err.println("\n-----PERSONA 3------\n");
-		libro3.prestamo();
-		libro3.mostrarDatos();
-		libro3.devolucion();
-		libro3.mostrarDatos();
-		
+
 	
-		System.err.println("\n-----PERSONA 4------\n");
-		libro6.prestamo();
-		libro6.mostrarDatos();
-		libro6.devolucion();
-		libro6.mostrarDatos();
 		
-		System.err.println("\n-----PERSONA 5------\n");
-		libro7.prestamo();
-		libro7.mostrarDatos();
-		libro7.devolucion();
-		libro7.mostrarDatos();
+		
+		
 		
 	}
 
